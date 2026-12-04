@@ -1,0 +1,4 @@
+Sube index.html, manifest.json, sw.js, icon-192.png e icon-512.png a la raíz del repositorio.
+Activa GitHub Pages en Settings/Configuración > Pages > Deploy from a branch > main > /(root) > Save.
+Cuando se publique, programa el NFC con la URL pública terminada en ?add=1.
+El NFC y el botón solo registran una vez por día.
